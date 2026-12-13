@@ -1,0 +1,8 @@
+{"step":1,"phase":"selection","action":"Screened untouched expert problems and verified 0 existing solution issues on GitHub and commons_contributions.json for PC-4935."}
+{"step":2,"phase":"literature","action":"Opened and inspected arXiv:2412.14320v2 (Sec. II-VI, Appendix B), arXiv:1806.08679 (Sec. 3-4.1), arXiv:1806.08625 (Sec. 5.3-5.7), arXiv:1712.04511, arXiv:1603.04442, arXiv:1204.1063, and arXiv:2409.18206."}
+{"step":3,"phase":"derivation","action":"Derived exact Koszul and Hilbert-Burch polynomial complexes for M3_idxD (D>=1), M3_idx2_perp, M4_vert, M3_vert_line, and M4_SK over Z_n[x^+-1, y^+-1, z^+-1] for arbitrary n>=2."}
+{"step":4,"phase":"diagnostic_fix","action":"Caught and fixed pi_2^Z sign in M3_idx2_perp, replaced index-2 constraint rows with primitive Z-basis (SNF [1,1] and [1,1,1]), and replaced S5-equivalent (1,2,4) with (2,5,13) in k=5 cross-ratio pair."}
+{"step":5,"phase":"certificate","action":"Serialized exact integer Laurent-polynomial complexes, 2D-disc membrane generators, constraint functionals, and rational cross-ratio witnesses to submission/certificate.json."}
+{"step":6,"phase":"verification_fix","action":"Ran verify.py; fixed step=0 dictionary overwrite and antipode bar in M3_idxD disc generators, achieving full pass in 0.121s with zero floats and 6/6 negative controls."}
+{"step":7,"phase":"cross_check","action":"Implemented independent_check.py (SymPy Grobner over QQ and GF(2), finite-torus CSS GSDs p=2,3,5 L=2,3,4, and 50 random GL_3(Q) matrices); fixed zero-negative-exponent shift and passed in 0.504s."}
+{"step":8,"phase":"documentation","action":"Wrote proof.md, README.md, log.md, LICENSE, and trace files cleanly documenting proved theorems vs open circuit-level FDLU RG in Question 1."}
